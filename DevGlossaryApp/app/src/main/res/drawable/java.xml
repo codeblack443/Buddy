@@ -1,0 +1,62 @@
+<!-- res/drawable/ic_java.xml -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+
+    <!-- Cup body -->
+    <path
+        android:fillColor="#A67E45"
+        android:pathData="M6,8 L15,8 L14.2,14 L6.8,14 Z" />
+
+    <!-- Cup rim (subtle top lip) -->
+    <path
+        android:fillColor="#906423"
+        android:pathData="M6,7.5 L15,7.5 L15,8 L6,8 Z" />
+
+    <!-- Handle (solid blob attached to cup’s right side) -->
+    <path
+        android:fillColor="#A93613"
+        android:pathData="M15.0,9
+                          C16.6,9 18.5,9.7 18.5,11
+                          C18.5,12.3 16.6,13 15.0,13
+                          L15.0,12
+                          C16.2,12 17.2,11.6 17.2,11
+                          C17.2,10.4 16.2,10 15.0,10 Z" />
+
+    <!-- Saucer -->
+    <path
+        android:fillColor="#A46D1B"
+        android:pathData="M4,16
+                          C6,17.6 18,17.6 20,16
+                          L20,17
+                          C18,18.6 6,18.6 4,17 Z" />
+
+    <!-- Steam 1 -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:strokeColor="#FF5722"
+        android:strokeWidth="1.2"
+        android:strokeLineCap="round"
+        android:pathData="M9,5 C9,4.2 9.6,3.9 9.6,3.2
+                          C9.6,2.6 9.2,2.2 9.0,2" />
+
+    <!-- Steam 2 -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:strokeColor="#D55B1F"
+        android:strokeWidth="1.2"
+        android:strokeLineCap="round"
+        android:pathData="M12,5.5 C12,4.7 12.6,4.3 12.6,3.6
+                          C12.6,3.0 12.2,2.6 12.0,2.4" />
+
+    <!-- Steam 3 -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:strokeColor="#FF5722"
+        android:strokeWidth="1.2"
+        android:strokeLineCap="round"
+        android:pathData="M14.5,6 C14.5,5.2 15.1,4.8 15.1,4.1
+                          C15.1,3.5 14.7,3.1 14.5,2.9" />
+</vector>

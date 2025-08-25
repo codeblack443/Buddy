@@ -1,0 +1,168 @@
+[
+  {
+    "term": "<br>",
+    "definition": "Creates a line break in HTML."
+  },
+  {
+    "term": "API",
+    "definition": "Application Programming Interface, used to connect software."
+  },
+  {
+    "term": "Kotlin",
+    "definition": "A modern programming language used for Android development."
+  },
+  [
+    {
+      "term": "Activity",
+      "definition": "A single, focused thing that a user can do. It's a component that provides a screen with a user interface, like an email app's screen for a new email."
+    },
+    {
+      "term": "Layout",
+      "definition": "A file that defines the structure for a user interface. It can use different layouts (e.g., `LinearLayout`, `ConstraintLayout`) and widgets (e.g., `TextView`, `Button`)."
+    },
+    {
+      "term": "Gradle",
+      "definition": "A build automation system used by Android Studio. It's responsible for compiling the code, managing dependencies, and packaging the app for release."
+    },
+    {
+      "term": "Manifest file (`AndroidManifest.xml`)",
+      "definition": "A crucial file that describes the fundamental characteristics of the app and defines each of its components. It specifies permissions, activities, and other key details for the Android OS."
+    },
+    {
+      "term": "Intent",
+      "definition": "A messaging object used to request an action from another app component. It can be used to start a new activity, service, or broadcast a message."
+    },
+    {
+      "term": "Fragment",
+      "definition": "A modular section of an activity. It has its own lifecycle and can be used to build a flexible user interface, such as for multi-pane layouts on larger screens."
+    },
+    {
+      "term": "View",
+      "definition": "The basic building block for user interface components. It's a small rectangle on the screen that can respond to user actions. Examples include `Button` and `TextView`."
+    },
+    {
+      "term": "Adapter",
+      "definition": "A bridge between a data source and a `RecyclerView` or `ListView`. It takes data from a source (like a list of items) and populates the view with that data."
+    },
+    {
+      "term": "Service",
+      "definition": "An application component that can perform long-running operations in the background without a user interface. It can continue running even if the user navigates away from the app."
+    }
+  ],
+  {
+    "kotlin_terms": [
+      {
+        "term": "val",
+        "definition": "A keyword used to declare a read-only (immutable) variable. Once assigned, its value cannot be changed."
+      },
+      {
+        "term": "var",
+        "definition": "A keyword used to declare a mutable variable. Its value can be reassigned after it's initialized."
+      },
+      {
+        "term": "data class",
+        "definition": "A class designed to hold data. The compiler automatically generates useful methods like equals(), hashCode(), toString(), and copy() for it, reducing boilerplate code."
+      },
+      {
+        "term": "Nullable type (?)",
+        "definition": "A type that can hold a null value. Kotlin's type system is null-safe by default, so you must explicitly declare if a variable can be null using the '?' operator (e.g., String?)."
+      },
+      {
+        "term": "Elvis operator (?:)",
+        "definition": "A binary operator that returns the expression on its left if it's not null, otherwise it returns the expression on the right. It's a concise way to handle null values."
+      },
+      {
+        "term": "Coroutine",
+        "definition": "A lightweight thread that allows for asynchronous programming. They are more efficient than traditional threads and are used for non-blocking operations in Android development."
+      },
+      {
+        "term": "Companion object",
+        "definition": "An object declared within a class, similar to static members in Java. It is a singleton and its members can be accessed directly using the class name."
+      },
+      {
+        "term": "Extension function",
+        "definition": "A feature that allows you to add new functions to an existing class without having to modify its source code. For example, you can add a new function to the String class."
+      },
+      {
+        "term": "Sealed class",
+        "definition": "A class that represents a restricted class hierarchy. It's used when a value can be of one of a finite number of types, but cannot have any other type."
+      }
+    ]
+  },
+  {
+    "django_terms": [
+      {
+        "term": "Model",
+        "definition": "A Python class that defines the structure of a database table. It maps to a specific table in your database and is used to perform CRUD (Create, Read, Update, Delete) operations."
+      },
+      {
+        "term": "View",
+        "definition": "A function or class that handles a web request and returns a web response. It contains the logic for a specific URL, fetching data from models and rendering templates."
+      },
+      {
+        "term": "Template",
+        "definition": "A file that contains static HTML, along with special syntax (template tags and variables) to dynamically generate content. Django views use templates to render the final HTML page."
+      },
+      {
+        "term": "URL configuration",
+        "definition": "Short for URL configuration. It is a set of mappings between URLs and the view functions that handle them. This is how Django determines which view to execute for a given URL."
+      },
+      {
+        "term": "ORM (Object-Relational Mapper)",
+        "definition": "A technique that lets you query and manipulate data from a database using an object-oriented paradigm. Django's ORM eliminates the need to write raw SQL queries."
+      },
+      {
+        "term": "App",
+        "definition": "A self-contained Django module that performs a specific task. A Django project is made up of one or more apps, which promotes reusability."
+      },
+      {
+        "term": "Migration",
+        "definition": "A file that describes changes to your database schema. Django's migration system tracks these changes and allows you to apply or revert them easily."
+      },
+      {
+        "term": "Signal",
+        "definition": "A framework that allows decoupled applications to get notified when certain events occur elsewhere in the project. For example, a signal can be sent after a user is saved to the database."
+      },
+      {
+        "term": "Middleware",
+        "definition": "A framework of hooks into Django's request/response processing. It's a light, low-level 'plugin' system for globally altering Django's input or output."
+      }
+    ]
+  },
+
+
+
+
+
+
+  {
+    "HTML": {
+      "<br>": "The <br> tag in HTML is used to insert a single line break. It is an empty tag, meaning it does not have a closing tag, and it is useful when you want text to continue on a new line without starting a new paragraph.",
+      "<p>": "The <p> tag defines a paragraph in HTML. Browsers automatically add some space before and after each paragraph to separate them visually from other elements.",
+      "<a>": "The <a> tag defines a hyperlink, which is used to link from one page to another. The most important attribute of the <a> element is the href attribute, which indicates the link's destination.",
+      "<div>": "The <div> tag defines a division or a section in an HTML document. It is used as a container for HTML elements, which is styled with CSS or manipulated with JavaScript.",
+      "<span>": "The <span> tag is used to group inline-elements in a document. It provides a way to apply styles or scripts to a part of the text without affecting the whole block.",
+      "<img>": "The <img> tag is used to embed images in an HTML page. It is a self-closing tag and requires the 'src' attribute to define the path to the image and the 'alt' attribute for alternative text.",
+      "<form>": "The <form> element is used to create an HTML form for user input. It can contain input elements like text fields, checkboxes, radio buttons, submit buttons, etc.",
+      "<input>": "The <input> tag is used within a form to declare input controls. It can accept different types such as text, password, checkbox, radio, file, etc., using the 'type' attribute.",
+      "<h1> to <h6>": "These tags are used to define HTML headings. <h1> is the largest and most important, and <h6> is the smallest. Headings help organize content and improve SEO."
+    },
+    "CSS": {
+      "color": "The 'color' property in CSS sets the color of text content inside an element. It accepts color names, HEX codes, RGB, RGBA, HSL, and HSLA formats.",
+      "background-color": "This property sets the background color of an element. It helps in designing visually appealing UI sections or highlighting areas.",
+      "margin": "Margin sets the space outside the border of an element. It creates distance between the element and neighboring elements.",
+      "padding": "Padding sets the space between the content of an element and its border. It helps in spacing out the content inside the box.",
+      "border": "The 'border' property adds a border around an element. It can be styled with width, color, and line type (solid, dotted, dashed, etc.).",
+      "display": "The 'display' property defines how an element is displayed in the document flow. Common values include block, inline, flex, grid, and none.",
+      "flex": "Flexbox is a layout model that allows elements within a container to be aligned and distributed efficiently, even when their size is unknown or dynamic.",
+      "position": "This property specifies how an element is positioned in the document. Values include static, relative, absolute, fixed, and sticky.",
+      "z-index": "The 'z-index' property defines the stack order of elements. Higher values appear in front of lower ones when elements overlap."
+    }
+  }
+
+
+
+
+
+]
+
